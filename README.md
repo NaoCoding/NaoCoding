@@ -3,7 +3,7 @@ Andy Lu ( Yu-An , Lu )
 ```
 ```
 Education
-National Taiwan Normal Univeristy, BS in Computer Science Sept 2023 – Now
+National Taiwan Normal Univeristy, BS in Computer Science Sept 2023 – Dec 2026(Estimate)
 ```
 ```
 Work Experience
