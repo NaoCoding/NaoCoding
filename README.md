@@ -7,7 +7,7 @@ National Taiwan Normal Univeristy, BS in Computer Science Sept 2023 – Dec 2026
 ```
 ```
 Work Experience
-Colonist.io   Product Developer Intern                   Sep 2026 - Now
+Colonist.io   Product Developer Intern                   Sep 2026 - Dec 2026
 Google        Software Engineer Intern                   Jun 2026 - Sep 2026
 Appier        Software Engineer Intern (Backend)         Oct 2025 - Apr 2026
 Google        STEP Intern                                Jun 2025 - Aug 2025
